@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name             = 'TurboLinkSDK'
-    s.version          = '2.0.13'
+    s.version          = '2.1.0'
     s.summary          = 'TurboLink iOS SDK'
 
 
